@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Helpdesk.Application.Tickets.GetById
+namespace Helpdesk.Application.Features.Tickets.GetById
 {
     internal class GetTicketByIdHandler
     {
